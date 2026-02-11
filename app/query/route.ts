@@ -1,5 +1,3 @@
-// import postgres from 'postgres';
-
 import postgres from "postgres";
 
 const sql = postgres(process.env.POSTGRES_URL!, { ssl: "require" });
@@ -20,6 +18,7 @@ export async function GET() {
   //   message:
   //     "Uncomment this file and remove this line. You can delete this file when you are finished.",
   // });
+
   try {
     return Response.json(await listInvoices());
   } catch (error) {
