@@ -115,11 +115,7 @@ export async function GET() {
       seedRevenue(),
     ]);
 
-<<<<<<< HEAD
     return Response.json({ message: "Database seeded successfully" });
-=======
-    return Response.json({ message: 'Database seeded successfully' });
->>>>>>> 62ec1eb4df3d06681f0734b777f1fbf73ea14a29
   } catch (error) {
     return Response.json({ error }, { status: 500 });
   }
